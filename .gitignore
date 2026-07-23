@@ -1,0 +1,9 @@
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+data/online_retail.csv
+data/cleaned_transactions.csv
+*.zip
